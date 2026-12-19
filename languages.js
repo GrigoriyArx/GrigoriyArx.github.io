@@ -45,7 +45,9 @@ const translations = {
       "An ant’s-eye view",
       "An arena with ancient ruins"
     ],
-    "auto": "Automatic"
+    "auto": "Automatic",
+    "portfolio": "Portfolio",
+    "allArt": "View all on ArtStation"
   },
   "ru": {
     "title": "ANTHAVEN — симулятор муравьиной колонии | GrigoriyArx",
@@ -92,7 +94,9 @@ const translations = {
     "language": "Язык",
     "prev": "Предыдущий кадр",
     "next": "Следующий кадр",
-    "close": "Закрыть"
+    "close": "Закрыть",
+    "portfolio": "Портфолио",
+    "allArt": "Все работы на ArtStation"
   },
   "uk": {
     "skip": "Перейти до вмісту",
@@ -139,7 +143,9 @@ const translations = {
       "Арена зі стародавніми руїнами"
     ],
     "name": "Григорій Іщенко",
-    "title": "ANTHAVEN — Симулятор мурашиної колонії | GrigoriyArx"
+    "title": "ANTHAVEN — Симулятор мурашиної колонії | GrigoriyArx",
+    "portfolio": "Портфоліо",
+    "allArt": "Усі роботи на ArtStation"
   },
   "ka": {
     "skip": "მთავარ შინაარსზე გადასვლა",
@@ -186,7 +192,9 @@ const translations = {
       "არენა უძველესი ნანგრევებით"
     ],
     "name": "Grigorii Ishchenko",
-    "title": "ANTHAVEN — ჭიანჭველების კოლონიის სიმულატორი | GrigoriyArx"
+    "title": "ANTHAVEN — ჭიანჭველების კოლონიის სიმულატორი | GrigoriyArx",
+    "portfolio": "პორტფოლიო",
+    "allArt": "ყველა ნამუშევარი ArtStation-ზე"
   },
   "de": {
     "skip": "Zum Inhalt",
@@ -233,7 +241,9 @@ const translations = {
       "Arena mit antiken Ruinen"
     ],
     "name": "Grigorii Ishchenko",
-    "title": "ANTHAVEN — Ameisenkolonie-Simulator | GrigoriyArx"
+    "title": "ANTHAVEN — Ameisenkolonie-Simulator | GrigoriyArx",
+    "portfolio": "Portfolio",
+    "allArt": "Alle Arbeiten auf ArtStation"
   },
   "fr": {
     "skip": "Aller au contenu",
@@ -280,7 +290,9 @@ const translations = {
       "Aire de chasse avec ruines antiques"
     ],
     "name": "Grigorii Ishchenko",
-    "title": "ANTHAVEN — Simulateur de fourmilière | GrigoriyArx"
+    "title": "ANTHAVEN — Simulateur de fourmilière | GrigoriyArx",
+    "portfolio": "Portfolio",
+    "allArt": "Tout voir sur ArtStation"
   },
   "es": {
     "skip": "Ir al contenido",
@@ -327,7 +339,9 @@ const translations = {
       "Zona de forrajeo con ruinas antiguas"
     ],
     "name": "Grigorii Ishchenko",
-    "title": "ANTHAVEN — Simulador de colonias de hormigas | GrigoriyArx"
+    "title": "ANTHAVEN — Simulador de colonias de hormigas | GrigoriyArx",
+    "portfolio": "Portafolio",
+    "allArt": "Ver todo en ArtStation"
   },
   "pt": {
     "skip": "Ir para o conteúdo",
@@ -374,7 +388,9 @@ const translations = {
       "Arena com ruínas antigas"
     ],
     "name": "Grigorii Ishchenko",
-    "title": "ANTHAVEN — Simulador de colônias de formigas | GrigoriyArx"
+    "title": "ANTHAVEN — Simulador de colônias de formigas | GrigoriyArx",
+    "portfolio": "Portfólio",
+    "allArt": "Ver tudo no ArtStation"
   },
   "it": {
     "skip": "Vai al contenuto",
@@ -421,7 +437,9 @@ const translations = {
       "Arena con antiche rovine"
     ],
     "name": "Grigorii Ishchenko",
-    "title": "ANTHAVEN — Simulatore di colonie di formiche | GrigoriyArx"
+    "title": "ANTHAVEN — Simulatore di colonie di formiche | GrigoriyArx",
+    "portfolio": "Portfolio",
+    "allArt": "Vedi tutto su ArtStation"
   },
   "pl": {
     "skip": "Przejdź do treści",
@@ -468,7 +486,9 @@ const translations = {
       "Arena ze starożytnymi ruinami"
     ],
     "name": "Grigorii Ishchenko",
-    "title": "ANTHAVEN — Symulator kolonii mrówek | GrigoriyArx"
+    "title": "ANTHAVEN — Symulator kolonii mrówek | GrigoriyArx",
+    "portfolio": "Portfolio",
+    "allArt": "Wszystkie prace na ArtStation"
   },
   "tr": {
     "skip": "İçeriğe geç",
@@ -515,7 +535,9 @@ const translations = {
       "Antik kalıntılarla dolu arena"
     ],
     "name": "Grigorii Ishchenko",
-    "title": "ANTHAVEN — Karınca kolonisi simülatörü | GrigoriyArx"
+    "title": "ANTHAVEN — Karınca kolonisi simülatörü | GrigoriyArx",
+    "portfolio": "Portfolyo",
+    "allArt": "Tüm çalışmaları ArtStation’da gör"
   },
   "ja": {
     "skip": "本文へ移動",
@@ -562,7 +584,9 @@ const translations = {
       "古代遺跡のあるエサ場"
     ],
     "name": "Grigorii Ishchenko",
-    "title": "ANTHAVEN — アリのコロニー育成シミュレーター | GrigoriyArx"
+    "title": "ANTHAVEN — アリのコロニー育成シミュレーター | GrigoriyArx",
+    "portfolio": "ポートフォリオ",
+    "allArt": "ArtStationですべての作品を見る"
   },
   "ko": {
     "skip": "본문으로 이동",
@@ -609,6 +633,8 @@ const translations = {
       "고대 유적이 있는 먹이 활동 영역"
     ],
     "name": "Grigorii Ishchenko",
-    "title": "ANTHAVEN — 개미 군체 육성 시뮬레이터 | GrigoriyArx"
+    "title": "ANTHAVEN — 개미 군체 육성 시뮬레이터 | GrigoriyArx",
+    "portfolio": "포트폴리오",
+    "allArt": "ArtStation에서 모든 작품 보기"
   }
 };
