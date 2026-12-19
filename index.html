@@ -2,34 +2,204 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <meta name="description" content="ANTHAVEN — an ant colony simulator for Android by GrigoriyArx.">
-  <title>ANTHAVEN · GrigoriyArx</title>
-  <style>
-    :root{--bg:#000;--ink:#f3e9d2;--muted:#a99c84;--accent:#e9a64a;--line:#3a2a18}
-    *{box-sizing:border-box}
-    body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px;text-align:center}
-    img{width:min(520px,100%);height:auto;display:block}
-    p{max-width:520px;margin:8px 0 0;color:var(--muted);line-height:1.5}
-    nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
-    a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:12px 22px;font-size:15px}
-    a:hover,a:focus-visible{border-color:var(--accent);color:var(--accent)}
-    a.main{background:var(--accent);border-color:var(--accent);color:#1a0f05;font-weight:600}
-    footer{margin-top:40px;font-size:13px;color:var(--muted)}
-    footer a{border:0;padding:0;color:var(--muted);text-decoration:underline}
-  </style>
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0c100c">
+  <title>ANTHAVEN — Ant Colony Simulator | GrigoriyArx</title>
+  <meta name="description" content="Raise your own colony and explore the nest through an ant’s eyes. Watch the trailer, browse screenshots and learn how to play ANTHAVEN on Android.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ANTHAVEN · GrigoriyArx">
+  <meta property="og:description" content="Raise your own colony and explore the nest through an ant’s eyes. Watch the trailer, browse screenshots and learn how to play ANTHAVEN on Android.">
+  <meta property="og:image" content="https://grigoriyarx.com/anthaven.webp">
+  <link rel="icon" href="brand.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="game-icon.png">
+  <link rel="preload" as="font" type="font/woff2" href="Anton.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="Onest.woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="languages.js"></script>
+  <script defer src="app.js"></script>
 </head>
 <body>
-  <img src="logo.jpg" alt="ANTHAVEN — Ant Colony Simulator" width="900" height="900">
-  <p>Watch a living ant colony grow on your phone: feed it, water it, decorate the arena, and come back to see what happened while you were away.</p>
-  <nav>
-    <a class="main" href="https://play.google.com/store/apps/details?id=com.grigoriyarx.anthaven">Get it on Google Play</a>
-    <a href="/anthaven/">Privacy Policy</a>
-  </nav>
-  <footer>© 2026 GrigoriyArx · <a href="mailto:anthaven.game@gmail.com">anthaven.game@gmail.com</a></footer>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.8"/><ellipse cx="12" cy="12" rx="4" ry="9.8"/><path d="M2.2 12h19.6"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M4 7.5h16l1 12.2c.1 1.2-.6 2.1-1.9 2.1H4.9c-1.3 0-2-.9-1.9-2.1Z"/><path d="M8 10V6a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="google" viewBox="0 0 24 26"><g fill="currentColor" stroke="none"><path d="M2.1.92q-.6.6-.6 1.66v20.84q0 .99.56 1.65l12-12.07zM3.25.27l11.7 11.8 3.29-3.32L5.11.69Q4.04.06 3.25.27ZM19.39 9.43 15.88 13l3.51 3.54 3.17-1.93q1.84-1.59 0-3.2ZM18.24 17.27l-3.29-3.34L3.23 25.72q.94.21 1.88-.42Z"/></g></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5.5 4.35a1.65 1.65 0 0 1 2.5-1.4l12.2 7.65a1.65 1.65 0 0 1 0 2.8L8 21.05a1.65 1.65 0 0 1-2.5-1.4Z"/></symbol>
+  <symbol id="tube" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M2.4 5Q-.5 7 .7 16q.3 3 3.6 3.4 7.4.9 15.5 0Q23 19 23.4 16q.8-5.1-.2-9-1-2.7-3.9-2.7Q10 3.6 4 4.5ZM10 8.5l6 3.5-6 3.5Z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 8 6.3q1 .8 2 0L21 6"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+  <symbol id="track" viewBox="0 0 110 44">
+    <path d="M2 25c14 16 49 13 47-5C48 8 29 13 40 24c7 7 21 6 39-2" stroke-width="1.8" stroke-dasharray="2 5" opacity=".73"/>
+    <g transform="translate(94 17) rotate(61)" stroke="currentColor" stroke-width="1.65">
+      <path d="M-1-7-8-12-8-16M1-7l7-5v-4M0 0-9-4-12-2M0 0l9-4 3 2M0 1l-8 2-4 5M0 1l8 2 4 5M0 3l-7 5-2 6M0 3l7 5 2 6"/>
+      <g fill="currentColor" stroke="none"><ellipse rx="4.5" ry="4" cy="-7"/><ellipse rx="3.3" ry="4.5"/><ellipse rx="5" ry="6.8" cy="11"/></g>
+    </g>
+  </symbol>
+</svg>
+<a class="skip" href="#games" data-t="skip">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a href="#games" class="brand" aria-label="GrigoriyArx"><img src="brand.svg" width="40" height="42" alt=""><span>Grigoriy<span>Arx</span></span></a>
+    <nav id="navigation" data-label="navigation" aria-label="Navigation">
+      <a href="#games" aria-current="location" data-t="games">Games</a>
+      <a href="#gallery" data-t="gallery">Gallery</a>
+      <a href="#guide" data-t="guide">How to play</a>
+      <a href="#assets" data-t="assets">3D assets</a>
+      <a href="#author" data-t="author">About me</a>
+    </nav>
+    <div class="right">
+      <div class="languages" hidden>
+        <button id="choose-language" type="button" aria-expanded="false" aria-controls="language-options">
+          <svg aria-hidden="true"><use href="#globe"/></svg><span id="locale">EN</span><svg class="caret" aria-hidden="true"><use href="#chev"/></svg>
+        </button>
+        <div id="language-options" role="group" aria-label="Language" data-label="language" hidden>
+          <button type="button" data-lang="auto" aria-pressed="true"><span data-t="auto">Automatic</span></button>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
+          <button type="button" data-lang="ru" lang="ru" aria-pressed="false">Русский</button>
+          <button type="button" data-lang="uk" lang="uk" aria-pressed="false">Українська</button>
+          <button type="button" data-lang="ka" lang="ka" aria-pressed="false">ქართული</button>
+          <button type="button" data-lang="de" lang="de" aria-pressed="false">Deutsch</button>
+          <button type="button" data-lang="fr" lang="fr" aria-pressed="false">Français</button>
+          <button type="button" data-lang="es" lang="es" aria-pressed="false">Español</button>
+          <button type="button" data-lang="pt" lang="pt" aria-pressed="false">Português</button>
+          <button type="button" data-lang="it" lang="it" aria-pressed="false">Italiano</button>
+          <button type="button" data-lang="pl" lang="pl" aria-pressed="false">Polski</button>
+          <button type="button" data-lang="tr" lang="tr" aria-pressed="false">Türkçe</button>
+          <button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語</button>
+          <button type="button" data-lang="ko" lang="ko" aria-pressed="false">한국어</button>
+        </div>
+      </div>
+      <button type="button" class="menu" aria-expanded="false" data-label="navigation" aria-label="Navigation" aria-controls="navigation"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero" id="games" aria-labelledby="title">
+    <div class="scene" aria-hidden="true">
+      <picture>
+        <source media="(max-width: 650px)" srcset="anthaven-small.webp">
+        <img src="anthaven.webp" alt="" fetchpriority="high" width="1921" height="819">
+      </picture>
+    </div>
+    <div class="wrap intro">
+      <div class="eyebrow" data-t="genre">Ant colony simulator</div>
+      <h1 id="title">ANTHAVEN</h1>
+      <p data-t="lead">Start with a queen and a few workers. Raise a colony and see the world through the eyes of a single ant.</p>
+      <div class="actions">
+        <a class="primary" href="https://play.google.com/store/apps/details?id=com.grigoriyarx.anthaven" target="_blank" rel="noopener" aria-label="Google Play"><svg aria-hidden="true"><use href="#google"/></svg>Google Play</a>
+        <a class="secondary" id="watch" href="https://www.youtube.com/watch?v=Gp10nvpILbc" target="_blank" rel="noopener" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#play"/></svg><span data-t="watch">Watch trailer</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap gallery" id="gallery" aria-labelledby="frames">
+    <div class="section-head">
+      <h2 id="frames"><span data-t="shots">Screenshots</span><svg class="track" aria-hidden="true"><use href="#track"/></svg></h2>
+      <div class="controls">
+        <button type="button" class="round prev" data-label="prev" aria-label="Previous image"><svg><use href="#chev"/></svg></button>
+        <button type="button" class="round next" data-label="next" aria-label="Next image"><svg><use href="#chev"/></svg></button>
+      </div>
+    </div>
+    <div class="rail">
+      <a href="game-6.webp" data-n="6"><img width="900" height="506" src="thumb-6.webp" alt="Inside the nest chambers"></a>
+      <a href="game-7.webp" data-n="7"><img width="900" height="506" src="thumb-7.webp" alt="An ant’s-eye view"></a>
+      <a href="game-8.webp" data-n="8"><img width="900" height="506" src="thumb-8.webp" alt="An arena with ancient ruins"></a>
+      <a href="game-5.webp" data-n="5"><img width="900" height="506" loading="lazy" src="thumb-5.webp" alt="A fern-filled ant farm"></a>
+      <a href="game-1.webp" data-n="1"><img width="478" height="850" loading="lazy" src="thumb-1.webp" alt="An overhead view of the colony"></a>
+      <a href="game-2.webp" data-n="2"><img width="478" height="850" loading="lazy" src="thumb-2.webp" alt="Choosing food for the colony"></a>
+      <a href="game-3.webp" data-n="3"><img width="478" height="850" loading="lazy" src="thumb-3.webp" alt="Workers at the nest entrance"></a>
+      <a href="game-4.webp" data-n="4"><img width="478" height="850" loading="lazy" src="thumb-4.webp" alt="The first days of the colony"></a>
+    </div>
+  </section>
+
+  <section class="wrap guide" id="guide" aria-labelledby="how">
+    <div class="phones" aria-hidden="true"><img src="thumb-1.webp" alt="" loading="lazy" width="478" height="850"><img src="thumb-2.webp" alt="" loading="lazy" width="478" height="850"></div>
+    <div class="tips">
+      <h2 id="how" data-t="guide">How to play</h2>
+      <details name="guide" open>
+        <summary data-t="q1">How do I get started?</summary>
+        <p data-t="a1">Fill the water dish and scatter some seeds in the arena. Your workers will find the food and carry it into the nest. Open a new chamber when the nest starts to get crowded.</p>
+      </details>
+      <details name="guide">
+        <summary data-t="q2">How do I see through an ant’s eyes?</summary>
+        <p data-t="a2">Pick any worker and switch to first-person view. Explore the tunnels, climb a fern or help the other ants carry food home.</p>
+      </details>
+      <details name="guide">
+        <summary data-t="q3">How do I start a hunt?</summary>
+        <p data-t="a3">Release a live mealworm into the arena. Watch the workers surround it and carry it back to the nest piece by piece. Take control of a worker to join the hunt.</p>
+      </details>
+      <details name="guide">
+        <summary data-t="q4">What happens when I close the game?</summary>
+        <p data-t="a4">The colony keeps growing. Check the nest the next day to see if new workers have emerged. Your progress is saved on your device, so uninstalling the game can erase it.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="wrap assets" id="assets" aria-labelledby="assets-title">
+    <h2 id="assets-title" data-t="assetsTitle">3D game assets</h2>
+    <div class="shops">
+      <article aria-labelledby="unity-shop">
+        <h3 id="unity-shop">
+          <a class="store-link" href="https://assetstore.unity.com/publishers/20029" target="_blank" rel="noopener">
+            <span class="unity-logo"><img src="unity-mark.svg" width="92" height="32" alt="Unity"> Asset Store</span>
+            <span class="visit"><svg aria-hidden="true"><use href="#bag"/></svg><span data-t="visit">Visit store</span></span>
+          </a>
+        </h3>
+        <div class="wall">
+          <a class="product" href="https://assetstore.unity.com/packages/3d/characters/animals/reptiles/dinosaurus-pack-with-babies-265297" target="_blank" rel="noopener" aria-label="Dinosaurus Pack with Babies · Unity Asset Store"><img src="dinosaurus-pack-with-babies.webp" loading="lazy" width="740" height="388" alt="Dinosaurus Pack with Babies"><span aria-hidden="true">Dinosaurus Pack with Babies</span></a>
+          <a class="product" href="https://assetstore.unity.com/packages/3d/characters/robots/droll-robots-pack1-268984" target="_blank" rel="noopener" aria-label="Droll Robots Pack1 · Unity Asset Store"><img src="droll-robots-pack1.webp" loading="lazy" width="740" height="388" alt="Droll Robots Pack1"><span aria-hidden="true">Droll Robots Pack1</span></a>
+          <a class="product" href="https://assetstore.unity.com/packages/3d/vehicles/land/vehicles-constructor-164686" target="_blank" rel="noopener" aria-label="Vehicles constructor · Unity Asset Store"><img src="vehicles-constructor.webp" loading="lazy" width="740" height="388" alt="Vehicles constructor"><span aria-hidden="true">Vehicles constructor</span></a>
+          <a class="product" href="https://assetstore.unity.com/packages/3d/characters/animals/farm-animals-families-282360" target="_blank" rel="noopener" aria-label="Farm Animals Families · Unity Asset Store"><img src="farm-animals-families.webp" loading="lazy" width="740" height="388" alt="Farm Animals Families"><span aria-hidden="true">Farm Animals Families</span></a>
+          <a class="product" href="https://assetstore.unity.com/packages/3d/characters/creatures/polyart-creatures-pack-160878" target="_blank" rel="noopener" aria-label="PolyArt Creatures Pack · Unity Asset Store"><img src="polyart-creatures-pack.webp" loading="lazy" width="740" height="388" alt="PolyArt Creatures Pack"><span aria-hidden="true">PolyArt Creatures Pack</span></a>
+          <a class="product" href="https://assetstore.unity.com/packages/3d/environments/sci-fi/building-constructor-rts-111076" target="_blank" rel="noopener" aria-label="Building Constructor RTS · Unity Asset Store"><img src="building-constructor-rts.webp" loading="lazy" width="740" height="388" alt="Building Constructor RTS"><span aria-hidden="true">Building Constructor RTS</span></a>
+        </div>
+      </article>
+      <article aria-labelledby="fab-shop">
+        <h3 id="fab-shop">
+          <a class="store-link" href="https://www.fab.com/sellers/GrigoriyArx" target="_blank" rel="noopener">
+            <img src="fab-mark.svg" width="51" height="32" alt="Fab">
+            <span class="visit"><svg aria-hidden="true"><use href="#bag"/></svg><span data-t="visit">Visit store</span></span>
+          </a>
+        </h3>
+        <div class="wall">
+          <a class="product" href="https://www.fab.com/listings/e0607b57-93f3-49e4-a4b1-efeb4a8f38c5" target="_blank" rel="noopener" aria-label="Emo Robot 05 · Fab"><img src="emo-robot-05.webp" loading="lazy" width="740" height="416" alt="Emo Robot 05"><span aria-hidden="true">Emo Robot 05</span></a>
+          <a class="product" href="https://www.fab.com/listings/3dc7c47a-0f97-4d72-8541-5f918023eb92" target="_blank" rel="noopener" aria-label="Emo Robot 04 · Fab"><img src="emo-robot-04.webp" loading="lazy" width="740" height="416" alt="Emo Robot 04"><span aria-hidden="true">Emo Robot 04</span></a>
+          <a class="product" href="https://www.fab.com/listings/5ca75aec-f030-4472-8f4f-f478dac2a8a8" target="_blank" rel="noopener" aria-label="Emo Robot 03 · Fab"><img src="emo-robot-03.webp" loading="lazy" width="740" height="416" alt="Emo Robot 03"><span aria-hidden="true">Emo Robot 03</span></a>
+          <a class="product" href="https://www.fab.com/listings/fb234f6d-35fa-405f-b226-167622d24371" target="_blank" rel="noopener" aria-label="Emo Robot 02 · Fab"><img src="emo-robot-02.webp" loading="lazy" width="740" height="416" alt="Emo Robot 02"><span aria-hidden="true">Emo Robot 02</span></a>
+          <a class="product" href="https://www.fab.com/listings/964dc427-fd07-4b3f-838c-6f634cfd7f5d" target="_blank" rel="noopener" aria-label="Emo Robot 01 · Fab"><img src="emo-robot-01.webp" loading="lazy" width="740" height="416" alt="Emo Robot 01"><span aria-hidden="true">Emo Robot 01</span></a>
+          <a class="product" href="https://www.fab.com/listings/e2a2560e-116a-44e2-b9ad-56125fb98670" target="_blank" rel="noopener" aria-label="Emo Robot 00 · Fab"><img src="emo-robot-00.webp" loading="lazy" width="740" height="416" alt="Emo Robot 00"><span aria-hidden="true">Emo Robot 00</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap developer" id="author" aria-labelledby="name">
+    <div class="portrait"><img src="grigorii.webp" width="500" height="500" alt="GrigoriyArx" loading="lazy"></div>
+    <div class="bio">
+      <div class="eyebrow" data-t="author">About me</div>
+      <h2 id="name" data-t="name">Grigorii Ishchenko</h2>
+      <p data-t="bio">I’m a 3D artist and the developer of ANTHAVEN. I publish game models of characters, animals and robots as GrigoriyArx. On YouTube, I share glimpses of my colony in ANTHAVEN.</p>
+      <div class="social"><a href="https://www.youtube.com/@GrigoriyArx" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#tube"/></svg>YouTube</a><a href="https://grigoriyio.artstation.com/" target="_blank" rel="noopener">ArtStation</a><a href="https://sketchfab.com/grigoriyarx" target="_blank" rel="noopener">Sketchfab</a></div>
+    </div>
+    <div id="contact">
+      <h3 data-t="contact">Get in touch</h3>
+      <p data-t="feedback">Found a bug or have an idea for the game? Send me an email.</p>
+      <a href="mailto:anthaven.game@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>anthaven.game@gmail.com</a>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>© 2026 GrigoriyArx</span><a href="https://grigoriyarx.github.io/anthaven/" target="_blank" rel="noopener" data-t="policy">ANTHAVEN privacy policy</a></footer>
+
+<dialog id="trailer" aria-labelledby="trailer-title">
+  <div class="top"><h3 id="trailer-title" data-t="trailer">ANTHAVEN trailer</h3><button class="round close" aria-label="Close" data-label="close" autofocus><svg><use href="#cross"/></svg></button></div>
+  <div class="player"></div>
+  <a class="on-youtube" href="https://www.youtube.com/watch?v=Gp10nvpILbc" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#tube"/></svg><span data-t="youtube">Watch on YouTube</span></a>
+</dialog>
+<dialog id="lightbox" aria-label="Gallery" data-label="gallery">
+  <div class="top"><span class="count"></span><button class="round close" aria-label="Close" data-label="close" autofocus><svg><use href="#cross"/></svg></button></div>
+  <div class="stage"><img alt=""></div>
+  <div class="caption"><button class="round prev" data-label="prev" aria-label="Previous image"><svg><use href="#chev"/></svg></button><span aria-live="polite"></span><button class="round next" data-label="next" aria-label="Next image"><svg><use href="#chev"/></svg></button></div>
+</dialog>
 </body>
 </html>
