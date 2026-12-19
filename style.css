@@ -70,7 +70,13 @@ nav a[aria-current]:after{content:"";height:2px;border-radius:3px;background:var
 .eyebrow{display:flex;align-items:center;gap:.88rem;text-transform:uppercase;font-weight:700;font-size:clamp(.88rem,1.06vw,1.1rem);letter-spacing:.145em;color:var(--sun);line-height:1.45}
 .eyebrow:before{content:"";display:block;width:2.55rem;height:2px;background:currentColor}
 h1{font:400 min(10.1vw,10.6rem)/1.1 Anton,Impact,sans-serif;letter-spacing:.005em;width:fit-content;margin:.85rem 0 1.3rem -.018em;color:#fff7df;font-synthesis:none}
-@supports(background-clip:text){h1{color:transparent;background: url('grain.svg') repeat 0 0 / 240px 133px,linear-gradient(178deg,#fffef2 3%,#fff5dd 60%,#ffe4ad);background-clip:text}}
+@supports(background-clip:text){h1{color:transparent;background:linear-gradient(178deg,#fffef2 3%,#fff5dd 60%,#ffe4ad);background-clip:text}}
+/* Small bites at the foot of the A and the top of the final N. */
+#title{
+  --corners:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 802 233' preserveAspectRatio='none'%3E%3Cpath d='M0 0H765V21C765 29 771 33 777 31C774 39 781 46 789 43C788 48 792 52 798 52H802V233H29V209C29 203 24 199 19 201C23 194 17 186 10 188C12 183 8 179 3 179H0Z'/%3E%3C/svg%3E");
+  -webkit-mask:var(--corners) center/100% 100% no-repeat;
+  mask:var(--corners) center/100% 100% no-repeat;
+}
 .intro p{font-size:clamp(1.12rem,1.39vw,1.48rem);line-height:1.55;letter-spacing:-.01em;color:#eeeee7;max-width:min(36.8vw,29em);text-wrap:pretty}
 .actions{gap:1rem;margin-top:clamp(1.85rem,2.38vw,2.85rem)}
 .actions a{justify-content:center;gap:.7em;min-height:3.6em;padding:.8em 1.6em;border:1px solid transparent;border-radius:.78em;font-size:clamp(1rem,1.16vw,1.23rem);font-weight:670;transition:transform .18s ease,background-color .18s ease,border-color .18s ease}
