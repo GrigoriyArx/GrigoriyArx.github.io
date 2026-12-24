@@ -4,19 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#0c100c">
-  <title>ANTHAVEN — Ant Colony Simulator | GrigoriyArx</title>
-  <meta name="description" content="Raise your own colony and explore the nest through an ant’s eyes. Watch the trailer, browse screenshots and learn how to play ANTHAVEN on Android.">
+  <title>CUBENZY &amp; ANTHAVEN | GrigoriyArx</title>
+  <meta name="description" content="Play CUBENZY, a 3D block puzzle across eight worlds, or raise an ant colony in ANTHAVEN. Watch gameplay and get both games on Google Play.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="ANTHAVEN · GrigoriyArx">
-  <meta property="og:description" content="Raise your own colony and explore the nest through an ant’s eyes. Watch the trailer, browse screenshots and learn how to play ANTHAVEN on Android.">
-  <meta property="og:image" content="https://grigoriyarx.com/anthaven.webp">
+  <meta property="og:title" content="CUBENZY &amp; ANTHAVEN · GrigoriyArx">
+  <meta property="og:description" content="Play CUBENZY, a 3D block puzzle across eight worlds, or raise an ant colony in ANTHAVEN. Watch gameplay and get both games on Google Play.">
+  <meta property="og:image" content="https://grigoriyarx.com/cubenzy-cover.jpg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="brand.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="game-icon.png">
   <link rel="preload" as="font" type="font/woff2" href="Anton.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="Onest.woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=3">
-  <script defer src="languages.js?v=4"></script>
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="style.css?v=launch6">
+  <script defer src="languages.js?v=launch6"></script>
+  <script defer src="app.js?v=launch6"></script>
 </head>
 <body>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -45,6 +48,7 @@
     <nav id="navigation" data-label="navigation" aria-label="Navigation">
       <a href="#games" aria-current="location" data-t="games">Games</a>
       <a href="#gallery" data-t="gallery">Gallery</a>
+      <a href="#videos" data-t="videos">Videos</a>
       <a href="#guide" data-t="guide">How to play</a>
       <a href="#assets" data-t="assets">3D assets</a>
       <a href="#portfolio" data-t="portfolio">Portfolio</a>
@@ -77,14 +81,33 @@
   </div>
 </header>
 <main>
-  <section class="hero" id="games" aria-labelledby="title">
+  <section class="hero cube initial" id="games" aria-labelledby="cube-title">
     <div class="scene" aria-hidden="true">
       <picture>
         <source media="(max-width: 650px)" srcset="anthaven-small.webp">
         <img src="anthaven.webp" alt="" fetchpriority="high" width="1921" height="819">
       </picture>
     </div>
-    <div class="wrap intro">
+    <div class="cube-scene" aria-hidden="true">
+      <div class="cube-posters">
+        <img src="cube-2.webp" alt="" width="540" height="960">
+        <img src="cube-3.webp" alt="" width="540" height="960">
+        <img src="cube-1.webp" alt="" width="540" height="960">
+      </div>
+    </div>
+    <div class="wrap deck">
+      <div class="switch" role="group" aria-label="Games" data-label="games" hidden>
+        <button class="round step-prev" aria-label="Previous game" data-label="gamePrev"><svg aria-hidden="true"><use href="#chev"/></svg></button>
+        <button class="pick" data-game="cubenzy" aria-pressed="true">CUBENZY<i><b></b></i></button>
+        <button class="pick" data-game="anthaven" aria-pressed="false">ANTHAVEN<i><b></b></i></button>
+        <button class="round step-next" aria-label="Next game" data-label="gameNext"><svg aria-hidden="true"><use href="#chev"/></svg></button>
+        <button class="auto-games" aria-label="Pause slideshow" data-label="gamePause">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.5 5V19M15.5 5V19" stroke-width="3.6"/></svg>
+          <svg aria-hidden="true"><use href="#play"/></svg>
+        </button>
+      </div>
+      <div class="slides">
+    <div class="intro ant" inert aria-hidden="true">
       <div class="eyebrow" data-t="genre">Ant colony simulator</div>
       <h1 id="title">ANTHAVEN</h1>
       <p data-t="lead">Start with a queen and a few workers. Raise a colony and see the world through the eyes of a single ant.</p>
@@ -93,6 +116,19 @@
         <a class="secondary" id="watch" href="https://www.youtube.com/watch?v=Gp10nvpILbc" target="_blank" rel="noopener" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#play"/></svg><span data-t="watch">Watch trailer</span></a>
       </div>
     </div>
+        <div class="intro cubenzy">
+          <div class="eyebrow" data-t="cubeTag">3D block puzzle · Android</div>
+          <h1 id="cube-title"><img src="cubenzy.webp" alt="CUBENZY" width="1120" height="1120"></h1>
+          <p data-t="cubeLead">Rotate falling blocks and clear layers across 24 levels in eight worlds. Can you keep your tower standing on a rocking raft?</p>
+          <div class="actions">
+            <a class="primary" href="https://play.google.com/store/apps/details?id=com.grigoriyarx.cubenzy" target="_blank" rel="noopener" aria-label="Google Play"><svg aria-hidden="true"><use href="#google"/></svg>Google Play</a>
+            <a class="secondary" href="https://www.youtube.com/shorts/FN5hP5fCBvg" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg><span data-t="gameplay">Gameplay</span></a>
+          </div>
+        </div>
+      </div>
+      <span class="sr" aria-live="polite" aria-atomic="true" id="game-choice"></span>
+    </div>
+
   </section>
 
   <section class="wrap gallery" id="gallery" aria-labelledby="frames">
@@ -103,7 +139,7 @@
         <button type="button" class="round next" data-label="next" aria-label="Next image"><svg><use href="#chev"/></svg></button>
       </div>
     </div>
-    <div class="rail">
+    <div class="rail" hidden>
       <a href="game-6.webp" data-n="6"><img width="900" height="506" src="thumb-6.webp" alt="Inside the nest chambers"></a>
       <a href="game-7.webp" data-n="7"><img width="900" height="506" src="thumb-7.webp" alt="An ant’s-eye view"></a>
       <a href="game-8.webp" data-n="8"><img width="900" height="506" src="thumb-8.webp" alt="An arena with ancient ruins"></a>
@@ -113,9 +149,56 @@
       <a href="game-3.webp" data-n="3"><img width="478" height="850" loading="lazy" src="thumb-3.webp" alt="Workers at the nest entrance"></a>
       <a href="game-4.webp" data-n="4"><img width="478" height="850" loading="lazy" src="thumb-4.webp" alt="The first days of the colony"></a>
     </div>
+    <div class="rail cube-rail">
+      <a href="cube-1.webp" data-n="1"><img width="900" height="1600" src="cube-1.webp" loading="lazy" alt="CUBENZY 1"></a>
+      <a href="cube-2.webp" data-n="2"><img width="900" height="1600" src="cube-2.webp" loading="lazy" alt="CUBENZY 2"></a>
+      <a href="cube-3.webp" data-n="3"><img width="900" height="1600" src="cube-3.webp" loading="lazy" alt="CUBENZY 3"></a>
+      <a href="cube-4.webp" data-n="4"><img width="900" height="1600" src="cube-4.webp" loading="lazy" alt="CUBENZY 4"></a>
+      <a href="cube-5.webp" data-n="5"><img width="900" height="1600" src="cube-5.webp" loading="lazy" alt="CUBENZY 5"></a>
+      <a href="cube-6.webp" data-n="6"><img width="900" height="1600" src="cube-6.webp" loading="lazy" alt="CUBENZY 6"></a>
+      <a href="cube-7.webp" data-n="7"><img width="900" height="1600" src="cube-7.webp" loading="lazy" alt="CUBENZY 7"></a>
+      <a href="cube-8.webp" data-n="8"><img width="900" height="1600" src="cube-8.webp" loading="lazy" alt="CUBENZY 8"></a>
+    </div>
   </section>
 
-  <section class="wrap guide" id="guide" aria-labelledby="how">
+  <section class="wrap videos" id="videos" aria-labelledby="video-title">
+    <div class="section-head">
+      <h2 id="video-title" data-t="videos">Videos</h2>
+      <div class="video-tools">
+        <a class="trailer-link" href="https://www.youtube.com/watch?v=Gp10nvpILbc" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg><span data-t="trailer">ANTHAVEN trailer</span></a>
+        <a class="channel" href="https://www.youtube.com/@GrigoriyArx" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#tube"/></svg>YouTube<svg aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+    </div>
+    <div class="clips">
+      <a class="clip cube-video" href="https://www.youtube.com/shorts/FN5hP5fCBvg" target="_blank" rel="noopener">
+        <span class="clip-cover"><img loading="lazy" src="short-1.webp" width="480" height="854" alt=""><svg aria-hidden="true"><use href="#play"/></svg></span>
+        <small>CUBENZY</small><span data-t="clip0">First look</span>
+      </a>
+      <a class="clip cube-video" href="https://www.youtube.com/shorts/-MupTTE8C30" target="_blank" rel="noopener">
+        <span class="clip-cover"><img loading="lazy" src="short-2.webp" width="480" height="854" alt=""><svg aria-hidden="true"><use href="#play"/></svg></span>
+        <small>CUBENZY</small><span data-t="clip1">84 kinds of cubes</span>
+      </a>
+      <a class="clip" href="https://www.youtube.com/shorts/kNx2yo-qtCY" target="_blank" rel="noopener">
+        <span class="clip-cover"><img loading="lazy" src="short-3.webp" width="480" height="854" alt=""><svg aria-hidden="true"><use href="#play"/></svg></span>
+        <small>ANTHAVEN</small><span data-t="clip2">Catching a fly</span>
+      </a>
+      <a class="clip" href="https://www.youtube.com/shorts/jZWOgCsOeo8" target="_blank" rel="noopener">
+        <span class="clip-cover"><img loading="lazy" src="short-4.webp" width="480" height="854" alt=""><svg aria-hidden="true"><use href="#play"/></svg></span>
+        <small>ANTHAVEN</small><span data-t="clip3">Ants vs. a mealworm</span>
+      </a>
+      <a class="clip" href="https://www.youtube.com/shorts/0viP0-aB9Mc" target="_blank" rel="noopener">
+        <span class="clip-cover"><img loading="lazy" src="short-5.webp" width="480" height="854" alt=""><svg aria-hidden="true"><use href="#play"/></svg></span>
+        <small>ANTHAVEN</small><span data-t="clip4">Life in the colony</span>
+      </a>
+      <a class="clip" href="https://www.youtube.com/shorts/kOAjiaqcWRw" target="_blank" rel="noopener">
+        <span class="clip-cover"><img loading="lazy" src="short-6.webp" width="480" height="854" alt=""><svg aria-hidden="true"><use href="#play"/></svg></span>
+        <small>ANTHAVEN</small><span data-t="clip5">Two cockroaches</span>
+      </a>
+    </div>
+  </section>
+
+  <div id="guide">
+  <section class="wrap guide game-help" hidden aria-labelledby="how">
     <div class="phones" aria-hidden="true"><img src="thumb-1.webp" alt="" loading="lazy" width="478" height="850"><img src="thumb-2.webp" alt="" loading="lazy" width="478" height="850"></div>
     <div class="tips">
       <h2 id="how" data-t="guide">How to play</h2>
@@ -137,6 +220,22 @@
       </details>
     </div>
   </section>
+  <section class="wrap guide game-help" aria-labelledby="cube-how">
+    <div class="phones" aria-hidden="true"><img src="cube-7.webp" alt="" loading="lazy" width="478" height="850"><img src="cube-4.webp" alt="" loading="lazy" width="478" height="850"></div>
+    <div class="tips">
+      <h2 id="cube-how" data-t="guide">How to play</h2>
+      <details name="cube-help" open>
+        <summary data-t="cq1">How do I clear a layer?</summary>
+        <p data-t="ca1">Fill every space at the same height. Rotate the piece to fit it into the remaining gaps.</p>
+      </details>
+      <details name="cube-help">
+        <summary data-t="cq2">How do I plan my next move?</summary>
+        <p data-t="ca2">The top right shows the next piece. Leave a space for it before dropping the current one.</p>
+      </details>
+
+    </div>
+  </section>
+  </div>
 
   <section class="wrap assets" id="assets" aria-labelledby="assets-title">
     <h2 id="assets-title" data-t="assetsTitle">3D game assets</h2>
@@ -219,7 +318,7 @@
     <div class="bio">
       <div class="eyebrow" data-t="author">About me</div>
       <h2 id="name" data-t="name">Grigorii Ishchenko</h2>
-      <p data-t="bio">I’m a 3D artist and the developer of ANTHAVEN. I worked as an architect for nearly ten years before moving into game development. I publish game models of characters, animals and robots as GrigoriyArx. On YouTube, I share glimpses of my colony in ANTHAVEN.</p>
+      <p data-t="bio">I’m a 3D artist and the developer of ANTHAVEN and CUBENZY. I worked as an architect for nearly ten years before moving into game development. I publish game models of characters, animals and robots as GrigoriyArx. On YouTube, I share glimpses of my colony in ANTHAVEN.</p>
       <div class="social"><a href="https://www.youtube.com/@GrigoriyArx" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#tube"/></svg>YouTube</a><a href="https://grigoriyio.artstation.com/" target="_blank" rel="noopener">ArtStation</a><a href="https://sketchfab.com/grigoriyarx" target="_blank" rel="noopener">Sketchfab</a></div>
     </div>
     <div id="contact">
@@ -229,7 +328,7 @@
     </div>
   </section>
 </main>
-<footer class="wrap"><span>© 2026 GrigoriyArx</span><a href="https://grigoriyarx.github.io/anthaven/" target="_blank" rel="noopener" data-t="policy">ANTHAVEN privacy policy</a></footer>
+<footer class="wrap"><span>© 2026 GrigoriyArx</span><a href="https://grigoriyarx.github.io/cubenzy/" target="_blank" rel="noopener" data-t="cubePolicy">CUBENZY privacy policy</a><a href="https://grigoriyarx.github.io/anthaven/" target="_blank" rel="noopener" data-t="policy">ANTHAVEN privacy policy</a></footer>
 
 <dialog id="trailer" aria-labelledby="trailer-title">
   <div class="top"><h3 id="trailer-title" data-t="trailer">ANTHAVEN trailer</h3><button class="round close" aria-label="Close" data-label="close" autofocus><svg><use href="#cross"/></svg></button></div>
